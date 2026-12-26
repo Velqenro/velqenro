@@ -1,16 +1,33 @@
-## Hi there 👋
+# Velqenro
 
-<!--
-**Velqenro/velqenro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer interested in backend engineering,
+real-time systems and open-source developer tools.
 
-Here are some ideas to get you started:
+I work primarily with Python and TypeScript, building
+web applications, APIs and reusable software components.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technology Stack
+
+| Area | Technologies |
+|---|---|
+| Languages | Python, TypeScript, JavaScript, SQL |
+| Backend | FastAPI, REST APIs, WebSockets |
+| Frontend | React, Tailwind CSS |
+| Databases | PostgreSQL, SQLite |
+| Infrastructure | Docker, GitHub Actions |
+| Tools | Git, Postman, VS Code |
+
+## Engineering Interests
+
+- Backend architecture and API design
+- Distributed systems and real-time communication
+- Database performance and optimization
+- Developer tooling and automation
+- Automated testing and code quality
+
+## Current Focus
+
+- Developing reusable open-source Python tools
+- Learning distributed systems and system design
+- Exploring AI-powered developer applications
+- Improving software reliability and maintainability
